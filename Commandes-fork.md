@@ -1,4 +1,5 @@
 # Fork un repo
+Cliquer sur le bouton "Fork"
 
 ![image](https://github.com/GhielminiTheo/Labo/assets/143067895/fecfa5af-acfd-4a20-8fff-9bf6e33549ca)
 

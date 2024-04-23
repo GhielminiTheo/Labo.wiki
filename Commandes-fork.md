@@ -1,6 +1,9 @@
 Clone du fork en local
 ```bash
-E:\CPNV\MON1>git clone https://github.com/GhielminiTheo/Labo.git
+[Input]
+git clone https://github.com/GhielminiTheo/Labo.git
+
+[Output]
 Cloning into 'Labo'...
 remote: Enumerating objects: 3, done.
 remote: Counting objects: 100% (3/3), done.
@@ -10,18 +13,25 @@ Receiving objects: 100% (3/3), done.
 ```
 Lister les Remote
 ```bash
-E:\CPNV\MON1\Labo>git remote -v
+[Input]
+git remote -v
+
+[Output]
 origin  https://github.com/GhielminiTheo/Labo.git (fetch)
 origin  https://github.com/GhielminiTheo/Labo.git (push)
 ```
 Ajout de remote
 ```bash
-E:\CPNV\MON1\Labo>git remote add upstream https://github.com/CPNV-ES-MON1/Labo.git
+[Input]
+git remote add upstream https://github.com/CPNV-ES-MON1/Labo.git
 ```
 Vérification
 
 ```bash
-E:\CPNV\MON1\Labo>git remote -v
+[Input]
+git remote -v
+
+[Output]
 origin  https://github.com/GhielminiTheo/Labo.git (fetch)
 origin  https://github.com/GhielminiTheo/Labo.git (push)
 upstream        https://github.com/CPNV-ES-MON1/Labo.git (fetch)
@@ -31,7 +41,10 @@ upstream        https://github.com/CPNV-ES-MON1/Labo.git (push)
 Pull du upstream sur repo local
 
 ```bash
-E:\CPNV\MON1\Labo>git pull upstream main
+[Input]
+git pull upstream main
+
+[Output]
 remote: Enumerating objects: 4, done.
 remote: Counting objects: 100% (4/4), done.
 remote: Compressing objects: 100% (3/3), done.
@@ -49,7 +62,9 @@ Fast-forward
 ```
 Afficher le status
 ```bash
-E:\CPNV\MON1\Labo>git status
+[Input]
+git status
+[Output]
 On branch main
 Your branch is ahead of 'origin/main' by 1 commit.
   (use "git push" to publish your local commits)
@@ -62,11 +77,15 @@ nothing added to commit but untracked files present (use "git add" to track)
 ```
 Ajout du fichier pour la préparation au commit
 ```bash
-E:\CPNV\MON1\Labo>git add .
+[Input]
+git add .
 ```
 Vérification du changement de status
 ```bash
-E:\CPNV\MON1\Labo>git status
+[Input]
+git status
+
+[Output]
 On branch main
 Your branch is ahead of 'origin/main' by 1 commit.
   (use "git push" to publish your local commits)
@@ -77,7 +96,10 @@ Changes to be committed:
 ```
 Commit du fichier help.html
 ```bash
-E:\CPNV\MON1\Labo>git commit -m "add help page"
+[Input]
+git commit -m "add help page"
+
+[Output]
 [main 2eb0986] add help page
  Committer: Th├®o Ghielmini <theo.ghielmini@eduvaud.ch>
 Your name and email address were configured automatically based
@@ -93,8 +115,13 @@ After doing this, you may fix the identity used for this commit with:
 
  1 file changed, 12 insertions(+)
  create mode 100644 help.html
+```
+Vérification du commit
+```bash
+[Input]
+git status
 
-E:\CPNV\MON1\Labo>git status
+[Output]
 On branch main
 Your branch is ahead of 'origin/main' by 2 commits.
   (use "git push" to publish your local commits)
@@ -103,7 +130,10 @@ nothing to commit, working tree clean
 ```
 Push du commit sur notre fork
 ```bash
-E:\CPNV\MON1\Labo>git push
+[Input]
+git push
+
+[Output]
 Enumerating objects: 4, done.
 Counting objects: 100% (4/4), done.
 Delta compression using up to 12 threads
